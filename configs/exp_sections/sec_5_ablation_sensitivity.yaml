@@ -1,0 +1,32 @@
+inherit: "../base.yaml"
+section:
+  section_id: "sec_5"
+  title: "Capacitance Calibration Ablation & Multi-Parameter Sensitivity"
+  mode: "ablation_sensitivity"
+  ablation_variants:
+    - variant_id: "v1_default_c1"
+      label: "v1.0 Default OpenDSS C1 (11.155 nF/km)"
+      apply_explicit_capacitance: false
+      cases: ["Case 1", "Case 2.3", "Case 3.1", "Case 4.1.2"]
+    - variant_id: "v2_calibrated_c1"
+      label: "v2.0 Calibrated C1=3.4, C0=1.6 nF/km"
+      apply_explicit_capacitance: true
+      c1_nf_km: 3.4
+      c0_nf_km: 1.6
+      cases: ["Case 1", "Case 2.3", "Case 3.1", "Case 4.1.2"]
+    - variant_id: "zero_c1"
+      label: "Ablation C1=0, C0=0 nF/km"
+      apply_explicit_capacitance: true
+      c1_nf_km: 0.0
+      c0_nf_km: 0.0
+      cases: ["Case 1", "Case 2.3", "Case 3.1", "Case 4.1.2"]
+  sensitivity_sweeps:
+    - param: "evcs_scale"
+      values: [0.5, 0.75, 1.0, 1.25, 1.5]
+      cases: ["Case 2.3", "Case 3.1", "Case 4.1.2"]
+    - param: "wind_scale"
+      values: [0.5, 1.0, 1.5, 2.0]
+      cases: ["Case 3.1", "Case 4.1.2"]
+    - param: "bess_ratio"
+      values: [0.0, 0.15, 0.30, 0.45]
+      cases: ["Case 4.1.1", "Case 4.1.2", "Case 4.1.3"]

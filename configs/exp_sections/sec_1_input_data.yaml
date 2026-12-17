@@ -1,0 +1,6 @@
+inherit: "../base.yaml"
+section:
+  section_id: "sec_1"
+  title: "Case Study & Input Data Characterization"
+  mode: "input_only"
+  output_csv: "input_profile_stats.csv"

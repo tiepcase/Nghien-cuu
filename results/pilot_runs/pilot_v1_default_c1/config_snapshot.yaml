@@ -1,0 +1,80 @@
+project:
+  name: "enhanced_ieee33_evcs_wtdg_bess"
+  framework_version: "v1.0"
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  checkpoints_dir: "results/checkpoints"
+  processed_metrics_dir: "results/processed_metrics"
+  figures_dir: "results/figures"
+  pilot_runs_dir: "results/pilot_runs"
+system_params:
+  base_kv: 12.66
+  slack_bus: 1
+  slack_pu: 1.0
+  phases: 3
+  num_buses: 33
+  num_lines: 32
+  time_step_hours: 1.0
+  horizon_steps: 24
+  apply_explicit_capacitance: false
+  line_c1_nf_km: 3.4
+  line_c0_nf_km: 1.6
+  voltage_min_pu: 0.95
+  voltage_max_pu: 1.05
+existing_elements:
+  capacitors:
+    - bus: 18
+      kvar: 160.0
+    - bus: 33
+      kvar: 225.0
+  base_dgs:
+    - name: "BaseDG18"
+      bus: 18
+      kw: 195.0
+      pf: 0.98
+      daily: "LS_Comm"
+    - name: "BaseDG22"
+      bus: 22
+      kw: 195.0
+      pf: 0.98
+      daily: "LS_Ind"
+    - name: "BaseDG25"
+      bus: 25
+      kw: 345.0
+      pf: 0.98
+      daily: "LS_Ind"
+    - name: "BaseDG33"
+      bus: 33
+      kw: 285.0
+      pf: 0.98
+      daily: "LS_Res"
+integration_params:
+  evcs_rated_kw: 250.0
+  evcs_pf: 0.95
+  wtdg_total_kw: 1400.0
+  wtdg_pf: 0.95
+  bess_to_wtdg_ratio: 0.3
+  bess_pf: 0.95
+evaluation_metrics:
+  - "p_loss_kwh"
+  - "q_loss_kvarh"
+  - "s_loss_kvah"
+  - "tvd_ave_pu"
+  - "v_min_pu"
+  - "p_max_sub_kw"
+  - "err_s_pct"
+pilot_run:
+  run_id: "pilot_v2_calibrated_c1"
+  cases:
+    - "Case 1"
+    - "Case 2.3"
+    - "Case 3.1"
+    - "Case 4.1.2"
+  save_config_snapshot: true
+framework_switches:
+  enable_evcs: true
+  enable_wtdg: true
+  enable_bess: true
+  apply_explicit_capacitance: false
+diagnostics:
+  log_intermediate_signals: true

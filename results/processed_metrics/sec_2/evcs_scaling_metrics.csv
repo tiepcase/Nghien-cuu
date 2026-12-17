@@ -1,0 +1,5 @@
+case,group,ref_case,bess_sched,p_loss_kwh,q_loss_kvarh,s_loss_kvah,tvd_ave_pu,v_min_pu,v_min_bus,v_min_hour,v_violation_095,p_max_sub_kw,framework_version,delta_p_pct,delta_q_pct,delta_s_pct,delta_tvd_pct,delta_s_vs_case1_pct
+Case 1,Base,Case 1,None,1424.07,809.93,1638.28,0.92402,0.9446,14,15,True,2547.47,v2.0,0.0,0.0,0.0,0.0,0.0
+Case 2.1,Case 2 (EVCS),Case 1,None,1450.2,823.91,1667.91,0.93228,0.9446,14,15,True,3048.04,v2.0,1.83,1.73,1.81,0.89,1.81
+Case 2.2,Case 2 (EVCS),Case 1,None,1518.47,870.98,1750.53,0.95252,0.9434,14,11,True,3510.62,v2.0,6.63,7.54,6.85,3.08,6.85
+Case 2.3,Case 2 (EVCS),Case 1,None,1638.31,950.12,1893.88,0.97997,0.9367,14,11,True,4130.39,v2.0,15.04,17.31,15.6,6.06,15.6

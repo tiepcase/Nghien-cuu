@@ -1,0 +1,13 @@
+case,group,ref_case,bess_sched,p_loss_kwh,q_loss_kvarh,s_loss_kvah,tvd_ave_pu,v_min_pu,v_min_bus,v_min_hour,v_violation_095,p_max_sub_kw,framework_version,ablation_id,ablation_label,p_loss_ref_kwh,q_loss_ref_kvarh,s_loss_ref_kvah,err_p_pct,err_q_pct,err_s_pct
+Case 1,Base,Case 1,None,1416.47,464.76,1490.77,0.92019,0.9448,14,15,True,2547.41,v2.0,v1_default_c1,v1.0 Default OpenDSS C1 (11.155 nF/km),1393.52,849.55,1631.12,1.65,-45.29,-8.6
+Case 2.3,Case 2 (EVCS),Case 1,None,1630.53,605.99,1739.5,0.97619,0.9369,14,11,True,4130.49,v2.0,v1_default_c1,v1.0 Default OpenDSS C1 (11.155 nF/km),1570.46,963.03,1842.22,3.82,-37.07,-5.58
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1504.44,515.48,1590.3,0.92225,0.9407,14,11,True,4063.62,v2.0,v1_default_c1,v1.0 Default OpenDSS C1 (11.155 nF/km),1420.13,861.91,1661.22,5.94,-40.19,-4.27
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1523.07,531.08,1613.0,0.93744,0.936,14,11,True,4155.87,v2.0,v1_default_c1,v1.0 Default OpenDSS C1 (11.155 nF/km),1429.74,870.89,1674.1,6.53,-39.02,-3.65
+Case 1,Base,Case 1,None,1424.07,809.93,1638.28,0.92402,0.9446,14,15,True,2547.47,v2.0,v2_calibrated_c1,"v2.0 Calibrated C1=3.4, C0=1.6 nF/km",1393.52,849.55,1631.12,2.19,-4.66,0.44
+Case 2.3,Case 2 (EVCS),Case 1,None,1638.31,950.12,1893.88,0.97997,0.9367,14,11,True,4130.39,v2.0,v2_calibrated_c1,"v2.0 Calibrated C1=3.4, C0=1.6 nF/km",1570.46,963.03,1842.22,4.32,-1.34,2.8
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1512.04,860.59,1739.79,0.92609,0.9405,14,11,True,4063.51,v2.0,v2_calibrated_c1,"v2.0 Calibrated C1=3.4, C0=1.6 nF/km",1420.13,861.91,1661.22,6.47,-0.15,4.73
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1530.72,875.93,1763.62,0.94127,0.9358,14,11,True,4155.78,v2.0,v2_calibrated_c1,"v2.0 Calibrated C1=3.4, C0=1.6 nF/km",1429.74,870.89,1674.1,7.06,0.58,5.35
+Case 1,Base,Case 1,None,1427.42,961.23,1720.9,0.92569,0.9445,14,15,True,2547.5,v2.0,zero_c1,"Ablation C1=0, C0=0 nF/km",1393.52,849.55,1631.12,2.43,13.15,5.5
+Case 2.3,Case 2 (EVCS),Case 1,None,1641.74,1100.96,1976.72,0.98163,0.9366,14,11,True,4130.27,v2.0,zero_c1,"Ablation C1=0, C0=0 nF/km",1570.46,963.03,1842.22,4.54,14.32,7.3
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1515.4,1011.88,1822.18,0.92777,0.9404,14,11,True,4063.46,v2.0,zero_c1,"Ablation C1=0, C0=0 nF/km",1420.13,861.91,1661.22,6.71,17.4,9.69
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1534.1,1027.09,1846.18,0.94295,0.9357,14,11,True,4155.74,v2.0,zero_c1,"Ablation C1=0, C0=0 nF/km",1429.74,870.89,1674.1,7.3,17.94,10.28

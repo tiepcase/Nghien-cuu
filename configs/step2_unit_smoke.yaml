@@ -1,0 +1,5 @@
+inherit: "base.yaml"
+smoke_test:
+  cases: ["Case 1", "Case 2.3", "Case 3.1"]
+  strict_nan_check: true
+  branch_loss_balance_tol_pct: 0.5

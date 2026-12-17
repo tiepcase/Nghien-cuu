@@ -1,0 +1,17 @@
+{
+  "n_cases": 16,
+  "spearman_rho_s": 0.8235,
+  "spearman_p_s": 8.83913936384215e-05,
+  "spearman_rho_p": 0.8235,
+  "spearman_p_p": 8.83913936384215e-05,
+  "mean_abs_err_s_pct": 5.02,
+  "max_abs_err_s_pct": 9.62,
+  "group_rank_consistency": {
+    "Case 2": true,
+    "Case 3": true,
+    "Case 4.1": true,
+    "Case 4.2": true,
+    "Case 4.3": true
+  },
+  "all_groups_rank_consistent": true
+}

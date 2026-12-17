@@ -1,0 +1,22 @@
+inherit: "base.yaml"
+step5_sync:
+  target_framework_version: "v2.0"
+  sections_to_verify:
+    - "sec_1"
+    - "sec_2"
+    - "sec_3"
+    - "sec_4"
+    - "sec_5"
+  overlap_check_cases:
+    - "Case 1"
+    - "Case 2.3"
+    - "Case 3.1"
+    - "Case 4.1.2"
+  required_figures:
+    - "fig01_input_profiles"
+    - "fig02_losses_and_benchmark"
+    - "fig03_tvd_comparison"
+    - "fig04_bus18_voltage_24h"
+    - "fig05_voltage_profile_33bus"
+    - "fig06_branch_losses"
+    - "fig07_ablation_sensitivity"

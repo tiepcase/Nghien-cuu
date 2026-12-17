@@ -1,0 +1,5 @@
+case,group,ref_case,bess_sched,p_loss_kwh,q_loss_kvarh,s_loss_kvah,tvd_ave_pu,v_min_pu,v_min_bus,v_min_hour,v_violation_095,p_max_sub_kw,framework_version,run_id,delta_p_pct,delta_q_pct,delta_s_pct,delta_tvd_pct,delta_s_vs_case1_pct,p_loss_ref_kwh,q_loss_ref_kvarh,s_loss_ref_kvah,err_p_pct,err_q_pct,err_s_pct
+Case 1,Base,Case 1,None,1424.07,809.93,1638.28,0.92402,0.9446,14,15,True,2547.47,v2.0,pilot_v2_calibrated_c1,0.0,0.0,0.0,0.0,0.0,1393.52,849.55,1631.12,2.19,-4.66,0.44
+Case 2.3,Case 2 (EVCS),Case 1,None,1638.31,950.12,1893.88,0.97997,0.9367,14,11,True,4130.39,v2.0,pilot_v2_calibrated_c1,15.04,17.31,15.6,6.06,15.6,1570.46,963.03,1842.22,4.32,-1.34,2.8
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1512.04,860.59,1739.79,0.92609,0.9405,14,11,True,4063.51,v2.0,pilot_v2_calibrated_c1,-7.71,-9.42,-8.14,-5.5,6.2,1420.13,861.91,1661.22,6.47,-0.15,4.73
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1530.72,875.93,1763.62,0.94127,0.9358,14,11,True,4155.78,v2.0,pilot_v2_calibrated_c1,1.24,1.78,1.37,1.64,7.65,1429.74,870.89,1674.1,7.06,0.58,5.35

@@ -1,0 +1,12 @@
+inherit: "base.yaml"
+pilot_run:
+  run_id: "pilot_v2_calibrated_c1"
+  cases: ["Case 1", "Case 2.3", "Case 3.1", "Case 4.1.2"]
+  save_config_snapshot: true
+framework_switches:
+  enable_evcs: true
+  enable_wtdg: true
+  enable_bess: true
+  apply_explicit_capacitance: true
+diagnostics:
+  log_intermediate_signals: true

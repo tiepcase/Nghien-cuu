@@ -1,0 +1,8 @@
+inherit: "../base.yaml"
+section:
+  section_id: "sec_3"
+  title: "WTDG Concentration vs Distribution (Cases 2.3 to 3.3)"
+  mode: "cases"
+  cases: ["Case 2.3", "Case 3.1", "Case 3.2", "Case 3.3"]
+  output_csv: "wtdg_concentration_metrics.csv"
+  export_spatial_temporal: false

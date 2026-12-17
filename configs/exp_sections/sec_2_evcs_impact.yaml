@@ -1,0 +1,8 @@
+inherit: "../base.yaml"
+section:
+  section_id: "sec_2"
+  title: "EVCS Penetration Impact (Cases 1 to 2.3)"
+  mode: "cases"
+  cases: ["Case 1", "Case 2.1", "Case 2.2", "Case 2.3"]
+  output_csv: "evcs_scaling_metrics.csv"
+  export_spatial_temporal: false

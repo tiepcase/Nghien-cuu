@@ -1,0 +1,36 @@
+case,group,ref_case,bess_sched,p_loss_kwh,q_loss_kvarh,s_loss_kvah,tvd_ave_pu,v_min_pu,v_min_bus,v_min_hour,v_violation_095,p_max_sub_kw,framework_version,sweep_param,sweep_value
+Case 4.1.1,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12D_12C,1524.09,868.71,1754.29,0.93536,0.9394,14,11,True,4062.8,v2.0,bess_ratio,0.0
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1519.4,868.57,1750.14,0.93641,0.939,14,11,True,4062.64,v2.0,bess_ratio,0.0
+Case 4.1.3,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_4D_4C_3X,1520.34,868.9,1751.11,0.93705,0.9389,14,11,True,4062.59,v2.0,bess_ratio,0.0
+Case 4.1.1,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12D_12C,1569.11,901.4,1809.6,0.95023,0.9412,14,11,True,4015.93,v2.0,bess_ratio,0.15
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1523.78,871.34,1755.32,0.93884,0.9374,14,11,True,4109.21,v2.0,bess_ratio,0.15
+Case 4.1.3,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_4D_4C_3X,1528.22,874.62,1760.79,0.94063,0.9403,14,11,True,4019.9,v2.0,bess_ratio,0.15
+Case 4.1.1,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12D_12C,1620.51,939.29,1873.05,0.96436,0.9409,14,15,True,3968.86,v2.0,bess_ratio,0.3
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1530.72,875.93,1763.62,0.94127,0.9358,14,11,True,4155.78,v2.0,bess_ratio,0.3
+Case 4.1.3,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_4D_4C_3X,1538.8,882.28,1773.79,0.94408,0.9417,14,11,True,3976.02,v2.0,bess_ratio,0.3
+Case 4.1.1,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12D_12C,1679.3,983.09,1945.9,0.97818,0.9373,14,15,True,3921.21,v2.0,bess_ratio,0.45
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1540.27,882.36,1775.1,0.94372,0.9342,14,11,True,4202.54,v2.0,bess_ratio,0.45
+Case 4.1.3,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_4D_4C_3X,1552.21,891.98,1790.24,0.9474,0.9422,14,15,True,3932.23,v2.0,bess_ratio,0.45
+Case 2.3,Case 2 (EVCS),Case 1,None,1513.56,865.58,1743.59,0.95205,0.9417,14,11,True,3285.5,v2.0,evcs_scale,0.5
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1388.91,776.86,1591.41,0.89793,0.9456,14,11,True,3216.75,v2.0,evcs_scale,0.5
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1406.36,791.59,1613.84,0.91332,0.9408,14,11,True,3311.77,v2.0,evcs_scale,0.5
+Case 2.3,Case 2 (EVCS),Case 1,None,1571.62,904.28,1813.21,0.96606,0.9392,14,11,True,3709.19,v2.0,evcs_scale,0.75
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1446.06,815.1,1659.97,0.91204,0.943,14,11,True,3640.54,v2.0,evcs_scale,0.75
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1464.23,830.19,1683.21,0.92734,0.9383,14,11,True,3734.72,v2.0,evcs_scale,0.75
+Case 2.3,Case 2 (EVCS),Case 1,None,1638.31,950.12,1893.88,0.97997,0.9367,14,11,True,4130.39,v2.0,evcs_scale,1.0
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1512.04,860.59,1739.79,0.92609,0.9405,14,11,True,4063.51,v2.0,evcs_scale,1.0
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1530.72,875.93,1763.62,0.94127,0.9358,14,11,True,4155.78,v2.0,evcs_scale,1.0
+Case 2.3,Case 2 (EVCS),Case 1,None,1713.93,1003.33,1986.01,0.99385,0.9342,14,11,True,4552.42,v2.0,evcs_scale,1.25
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1586.79,913.35,1830.88,0.94005,0.938,14,11,True,4485.3,v2.0,evcs_scale,1.25
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1606.1,929.0,1855.42,0.95515,0.9333,14,11,True,4577.94,v2.0,evcs_scale,1.25
+Case 2.3,Case 2 (EVCS),Case 1,None,1798.66,1064.04,2089.82,1.00771,0.9317,14,11,True,4975.51,v2.0,evcs_scale,1.5
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1670.69,973.65,1933.7,0.95401,0.9356,14,11,True,4908.09,v2.0,evcs_scale,1.5
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1690.75,989.7,1959.12,0.96906,0.9308,14,11,True,5001.16,v2.0,evcs_scale,1.5
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1573.99,904.46,1815.35,0.95311,0.9386,14,11,True,4096.89,v2.0,wind_scale,0.5
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1589.27,916.08,1834.39,0.96315,0.9347,14,11,True,4189.84,v2.0,wind_scale,0.5
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1512.04,860.59,1739.79,0.92609,0.9405,14,11,True,4063.51,v2.0,wind_scale,1.0
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1530.72,875.93,1763.62,0.94127,0.9358,14,11,True,4155.78,v2.0,wind_scale,1.0
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1452.7,818.7,1667.52,0.89902,0.9424,14,11,True,4029.91,v2.0,wind_scale,1.5
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1473.76,836.9,1694.81,0.91939,0.937,14,11,True,4121.85,v2.0,wind_scale,1.5
+Case 3.1,Case 3 (WTDG),Case 2.3,None,1396.2,778.94,1598.78,0.87197,0.9443,14,11,True,3996.12,v2.0,wind_scale,2.0
+Case 4.1.2,Case 4.1 (2x WTDG+BESS),Case 3.1,BESS_12C_12D,1418.5,799.07,1628.08,0.89755,0.9381,14,11,True,4088.05,v2.0,wind_scale,2.0

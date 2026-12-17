@@ -1,0 +1,407 @@
+[
+  {
+    "case": "Case 1",
+    "group": "Base",
+    "ref_case": "Case 1",
+    "evcs": [],
+    "dg_sites": [],
+    "dg_kw": 0,
+    "bess_kw": 0,
+    "bess_sched": null
+  },
+  {
+    "case": "Case 2.1",
+    "group": "Case 2 (EVCS)",
+    "ref_case": "Case 1",
+    "evcs": [
+      2,
+      3,
+      19
+    ],
+    "dg_sites": [],
+    "dg_kw": 0,
+    "bess_kw": 0,
+    "bess_sched": null
+  },
+  {
+    "case": "Case 2.2",
+    "group": "Case 2 (EVCS)",
+    "ref_case": "Case 1",
+    "evcs": [
+      2,
+      3,
+      4,
+      19,
+      20,
+      22
+    ],
+    "dg_sites": [],
+    "dg_kw": 0,
+    "bess_kw": 0,
+    "bess_sched": null
+  },
+  {
+    "case": "Case 2.3",
+    "group": "Case 2 (EVCS)",
+    "ref_case": "Case 1",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [],
+    "dg_kw": 0,
+    "bess_kw": 0,
+    "bess_sched": null
+  },
+  {
+    "case": "Case 3.1",
+    "group": "Case 3 (WTDG)",
+    "ref_case": "Case 2.3",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      11,
+      13
+    ],
+    "dg_kw": 700,
+    "bess_kw": 0,
+    "bess_sched": null
+  },
+  {
+    "case": "Case 3.2",
+    "group": "Case 3 (WTDG)",
+    "ref_case": "Case 2.3",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      29,
+      30
+    ],
+    "dg_kw": 200,
+    "bess_kw": 0,
+    "bess_sched": null
+  },
+  {
+    "case": "Case 3.3",
+    "group": "Case 3 (WTDG)",
+    "ref_case": "Case 2.3",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "dg_kw": 100,
+    "bess_kw": 0,
+    "bess_sched": null
+  },
+  {
+    "case": "Case 4.1.1",
+    "group": "Case 4.1 (2x WTDG+BESS)",
+    "ref_case": "Case 3.1",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      10
+    ],
+    "dg_kw": 700,
+    "bess_kw": 210,
+    "bess_sched": "BESS_12D_12C"
+  },
+  {
+    "case": "Case 4.1.2",
+    "group": "Case 4.1 (2x WTDG+BESS)",
+    "ref_case": "Case 3.1",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      12,
+      29
+    ],
+    "dg_kw": 700,
+    "bess_kw": 210,
+    "bess_sched": "BESS_12C_12D"
+  },
+  {
+    "case": "Case 4.1.3",
+    "group": "Case 4.1 (2x WTDG+BESS)",
+    "ref_case": "Case 3.1",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      11,
+      29
+    ],
+    "dg_kw": 700,
+    "bess_kw": 210,
+    "bess_sched": "BESS_4D_4C_3X"
+  },
+  {
+    "case": "Case 4.2.1",
+    "group": "Case 4.2 (7x WTDG+BESS)",
+    "ref_case": "Case 3.2",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      9,
+      10,
+      11,
+      13,
+      27,
+      30
+    ],
+    "dg_kw": 200,
+    "bess_kw": 60,
+    "bess_sched": "BESS_12D_12C"
+  },
+  {
+    "case": "Case 4.2.2",
+    "group": "Case 4.2 (7x WTDG+BESS)",
+    "ref_case": "Case 3.2",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      9,
+      11,
+      13,
+      14,
+      26,
+      33
+    ],
+    "dg_kw": 200,
+    "bess_kw": 60,
+    "bess_sched": "BESS_12C_12D"
+  },
+  {
+    "case": "Case 4.2.3",
+    "group": "Case 4.2 (7x WTDG+BESS)",
+    "ref_case": "Case 3.2",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      10,
+      12,
+      13,
+      14,
+      29,
+      30
+    ],
+    "dg_kw": 200,
+    "bess_kw": 60,
+    "bess_sched": "BESS_4D_4C_3X"
+  },
+  {
+    "case": "Case 4.3.1",
+    "group": "Case 4.3 (14x WTDG+BESS)",
+    "ref_case": "Case 3.3",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "dg_kw": 100,
+    "bess_kw": 30,
+    "bess_sched": "BESS_12D_12C"
+  },
+  {
+    "case": "Case 4.3.2",
+    "group": "Case 4.3 (14x WTDG+BESS)",
+    "ref_case": "Case 3.3",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      33
+    ],
+    "dg_kw": 100,
+    "bess_kw": 30,
+    "bess_sched": "BESS_12C_12D"
+  },
+  {
+    "case": "Case 4.3.3",
+    "group": "Case 4.3 (14x WTDG+BESS)",
+    "ref_case": "Case 3.3",
+    "evcs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      19,
+      20,
+      21,
+      22
+    ],
+    "dg_sites": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31
+    ],
+    "dg_kw": 100,
+    "bess_kw": 30,
+    "bess_sched": "BESS_4D_4C_3X"
+  }
+]

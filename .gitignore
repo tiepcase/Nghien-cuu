@@ -1,0 +1,16 @@
+# Python caches & temporary artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & Office temporary files
+Thumbs.db
+.DS_Store
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Heavy raw simulation checkpoints (reproducible via scripts/run_experiment.py)
+results/checkpoints/

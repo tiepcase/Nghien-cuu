@@ -1,0 +1,4 @@
+zone,num_buses,total_kw,total_kvar,share_kw_pct,framework_version
+Commercial,17,1505.0,740.0,40.51,v2.0
+Industrial,7,1290.0,610.0,34.72,v2.0
+Residential,8,920.0,950.0,24.76,v2.0
