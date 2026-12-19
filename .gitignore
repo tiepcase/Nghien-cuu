@@ -14,3 +14,6 @@ Thumbs.db
 
 # Heavy raw simulation checkpoints (reproducible via scripts/run_experiment.py)
 results/checkpoints/
+
+# Thu nghiem Buoc 2: bao Git bo qua file nay
+test_theo_doi.txt
